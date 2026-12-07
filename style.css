@@ -2,10 +2,34 @@ body {
     background-color: #e6c17c;
     margin: 0;
     padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 h1 {
     font-size: 20em;
     font-family: 'Arial Black', sans-serif;
     color: #413525;
+    margin: 0;
+    text-align: center;
+}
+
+@media (max-width: 1900px) {
+    h1 {
+        font-size: 14vw;
+    }
+}
+
+@media (max-width: 900px) {
+    h1 {
+        font-size: 20vw;
+    }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+    h1 {
+        font-size: 12vw;
+    }
 }
